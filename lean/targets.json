@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010156-A9F3-PerfectDifferenceSetWithSubcubicEndpoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fc32fa2e0106230a0b77d499f2407716940aa046b75da0af90f4230d9a8cf524",
+      "source": {
+        "revision": "d37d5acccc718f6b8993f96ce7e300e0a58473e3",
+        "path": "README.md",
+        "sha256": "585af3d7f42c44b8d1e8dd41a1e86219708aa81aa2638cb0104a09cf2e0883f4",
+        "authors": [
+          "Javier Cilleruelo",
+          "Melvyn B. Nathanson"
+        ],
+        "locator": "Cilleruelo and Nathanson, arXiv:math/0609244v1, section 4.1, Problem 1, p. 9.",
+        "prior_credit": "Cilleruelo and Nathanson posed the question. Theorem 1 of version 3.0 by schulzee and AI collaborators gives a logarithmic saving over the cubic bound on the larger member and supplies an external Lean proof. The smaller member satisfies the same upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a perfect difference set for which the smaller member $t_n=b_n$ of the representation of $n$ satisfies $t_n=o(n^3)$ as $n\\to\\infty$? In full, for every $\\varepsilon>0$ there must be an integer $N\\ge 1$ such that $b_n<\\varepsilon n^3$ for all integers $n\\ge N$. Since $a_n=b_n+n$, the question is equivalent to $a_n=o(n^3)$.",
+          "title": "Cilleruelo and Nathanson’s subcubic bound for perfect difference representations",
+          "value": "This formulation records the little-oh comparison for the smaller member specified by the authors. It expresses the threshold for every positive error tolerance and lets a proof transfer from the larger member of the same pair."
+        },
+        "zh": {
+          "statement": "是否存在一个完美差集，使得当 $n\\to\\infty$ 时，差值 $n$ 的唯一表示中的较小元素 $t_n=b_n$ 满足 $t_n=o(n^3)$？具体而言，对任意 $\\varepsilon>0$，都存在整数 $N\\ge 1$，使得每个整数 $n\\ge N$ 都满足 $b_n<\\varepsilon n^3$。由 $a_n=b_n+n$ 可知，这等价于 $a_n=o(n^3)$。",
+          "title": "西列鲁埃洛和纳森森关于完美差集表示的小于三次阶上界问题",
+          "value": "该命题保留作者对较小元素提出的小于三次阶要求，并明确每个正误差对应的阈值。对同一有序对的较大元素建立上界后，即可传递给较小元素。"
+        }
+      }
+    }
+  }
 }
